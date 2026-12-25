@@ -1,22 +1,5 @@
-<div align="left">
-
-```sh
-$ whoami
-m0sshead
-
-$ cat ~/bio
-lost in the terminal.
-
-$ pwd
-/somewhere/off-track
+```yaml
+focus:    security fundamentals · linux · networking · practical ai
+style:    hands-on · minimal · local-first
+workflow: terminal-first
 ```
-
-building small, local-first tools and exploring systems & security.
-
-- **learning:** linux · networking · cybersecurity fundamentals
-
-<br>
-
-<sub><i>"nothing happened."</i></sub>
-
-</div>
