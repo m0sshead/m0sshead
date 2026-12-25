@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="left">
 
-<!--
-**m0sshead/m0sshead** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```sh
+$ whoami
+m0sshead
 
-Here are some ideas to get you started:
+$ cat ~/bio
+lost in the terminal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ pwd
+/somewhere/off-track
+building small, local-first tools and exploring systems & security.
+learning: linux · networking · cybersecurity fundamentals
+<sub><i>"nothing happened."</i></sub>
+</div>
